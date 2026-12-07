@@ -16,7 +16,7 @@
   "license": "MIT",
   "devDependencies": {
     "env-cmd": "^11.0.0",
-    "tsdown": "^0.23.7"
+    "tsdown": "^0.23.8"
   },
   "dependencies": {
     "@streetsidesoftware/github-action-toolkit": "^1.0.0",
